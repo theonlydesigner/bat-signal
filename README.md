@@ -23,7 +23,8 @@ all components mount exclusively on the back side to keep the front face looking
 | Big Plastic Ziplock | 5 | 2.70 |
 | Small Plastic Zip for small components | 5 | 1.50 |
 | Vinyl Sheets for Stickers | 5 | 4.20 |
-| **Total** | | **21.95** |
+| Soldering Iron | 1 | 9 |
+| **Total** | | **30.95** |
 
 ## visual showcase
 
