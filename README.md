@@ -12,18 +12,18 @@ all components mount exclusively on the back side to keep the front face looking
 
 ## bill of materials (BOM)
 
-| Name | Quantity | Price |
-| :--- | :---: | :---: |
-| Coin Socket | 5 | 0.63 |
-| Lithium Coin Battery | 5 | 1.17 |
-| Slide Switch | 5 | 0.15 |
-| 100 Ohm Resistor | 26 | 0.15 |
-| 5mm LED Yellow | 13 | 0.15 |
-| PCB | 5 | 11.30 |
-| Big Plastic Ziplock | 5 | 2.70 |
-| Small Plastic Zip for small components | 5 | 1.50 |
-| Vinyl Sheets for Stickers | 5 | 4.20 |
-| Soldering Iron | 1 | 9 |
+| Name | Quantity | Price | Links |
+| :--- | :---: | :---: | :---: |
+| Coin Socket | 5 | 0.63 | [Link](https://robu.in/product/cr2032-cr2025-coin-battery-socket-holder-5pcs/)
+| Lithium Coin Battery | 5 | 1.17 | [Link](https://robu.in/product/duracell-cr2032-3v-lithium-coin-battery-pack-of-5/)
+| Slide Switch | 5 | 0.15 | [Link](https://robu.in/product/slide-switch-ss-12d03-1p2t/)
+| 100 Ohm Resistor | 26 | 0.15 | [Link](https://robu.in/product/0-25w-100-ohm-resistor-pack-of-100/)
+| 5mm LED Yellow | 13 | 0.15 | [Link](https://robu.in/product/5mm-dip-led-yellow-50-pcs/)
+| PCB | 5 | 11.30 | From JLCPCB
+| Big Plastic Ziplock | 5 | 2.70 | [Link]()
+| Small Plastic Zip for small components | 5 | 1.50 | [Link]()
+| Vinyl Sheets for Stickers | 5 | 4.20 | [Link]()
+| Soldering Iron | 1 | 9 | [Link](https://www.amazon.in/Alts-Soldering-Iron-Soldering-Kit-Original/dp/B0DJKMSJMZ)
 | **Total** | | **30.95** |
 
 ## visual showcase
