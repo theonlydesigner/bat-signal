@@ -19,12 +19,12 @@ all components mount exclusively on the back side to keep the front face looking
 | Slide Switch | 5 | 0.15 | [Link](https://robu.in/product/slide-switch-ss-12d03-1p2t/)
 | 100 Ohm Resistor | 26 | 0.15 | [Link](https://robu.in/product/0-25w-100-ohm-resistor-pack-of-100/)
 | 5mm LED Yellow | 13 | 0.15 | [Link](https://robu.in/product/5mm-dip-led-yellow-50-pcs/)
-| PCB | 5 | 11.30 | From JLCPCB
+| PCB | 5 | 12 | From JLCPCB
 | Big Plastic Ziplock | 5 | 2.70 | [Link](https://www.amazon.in/Safe-Anti-Static-Shielding-Resealable-Silver/dp/B0FP4PWDRF)
 | Small Plastic Zip for small components | 5 | 1.50 | [Link](https://www.amazon.in/Dewangan-Transparent-Resealable-Visibility-Organization/dp/B0HH9MNKHY)
 | Vinyl Sheets for Stickers | 5 | 4.20 | [Link](https://www.amazon.in/TeQuiero-Inkjet-Matte-Sticker-Adhesive/dp/B07Z2SKZNL?th=1)
 | Soldering Iron | 1 | 9 | [Link](https://www.amazon.in/Alts-Soldering-Iron-Soldering-Kit-Original/dp/B0DJKMSJMZ)
-| **Total** | | **30.95** |
+| **Total** | | **31.65** |
 
 ## visual showcase
 
