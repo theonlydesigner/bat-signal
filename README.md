@@ -25,7 +25,7 @@ all components mount exclusively on the back side to keep the front face looking
 | Vinyl Sheets for Stickers | 5 | 4.20 | [Link](https://www.amazon.in/TeQuiero-Inkjet-Matte-Sticker-Adhesive/dp/B07Z2SKZNL?th=1)
 | Soldering Iron | 1 | 19 | Comprises of multiple products on Robu
 | Reserve | | 30 | For price changes and unexpected freight taxes
-| **Total** | | **70** |
+| **Total** | | **71** |
 
 ## visual showcase
 
